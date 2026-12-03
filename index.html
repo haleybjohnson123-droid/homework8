@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Group Sign-Up</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="box">
+      <h1>Study Group Sign-Up</h1>
+      <p>Find a study buddy for finals week or grab coffee on campus.</p>
+
+      <form id="studyForm" novalidate>
+        <div class="row">
+          <label for="studentName">Name</label>
+          <input type="text" id="studentName" name="studentName" placeholder="Your name" />
+          <span class="error" id="nameError"></span>
+        </div>
+
+        <div class="row">
+          <label for="studentEmail">School Email</label>
+          <input type="email" id="studentEmail" name="studentEmail" placeholder="you@school.edu" />
+          <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="row">
+          <label for="subject">Class / Subject</label>
+          <select id="subject" name="subject">
+            <option value="">Choose a subject</option>
+            <option value="Web Dev">Web Dev</option>
+            <option value="Stats">Stats</option>
+            <option value="Bio">Bio</option>
+            <option value="History">History</option>
+          </select>
+          <span class="error" id="subjectError"></span>
+        </div>
+
+        <div class="row">
+          <label for="studyNotes">What are you working on?</label>
+          <textarea
+            id="studyNotes"
+            name="studyNotes"
+            rows="3"
+            placeholder="Chapters, study guide, project..."
+          ></textarea>
+          <span class="error" id="notesError"></span>
+        </div>
+
+        <button type="submit">Join Group</button>
+        <button type="button" id="tipBtn">Get Study Advice</button>
+      </form>
+
+      <p id="statusMsg"></p>
+
+      <div class="tip-area">
+        <h2>Random Advice</h2>
+        <p id="tipBox">Click "Get Study Advice" to fetch a tip.</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
